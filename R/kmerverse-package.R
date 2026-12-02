@@ -20,7 +20,6 @@ core <- c(
 )
 
 # Exports that more than one kmerverse package provides on purpose, as
-# equivalent functions. `conda_bin()` finds the conda executable in both
-# lims2sra and sra2lab; each reads its own option (`lims2sra.conda`,
-# `sra2lab.conda`), so call it with `pkg::` if you set one of them.
-known_shared <- c("conda_bin")
+# equivalent functions. None at present: the member packages export no
+# names in common (tested in tests/testthat/test-kmerverse.R).
+known_shared <- character(0)

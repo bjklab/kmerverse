@@ -30,17 +30,19 @@ requirements.
 
 ```r
 library(kmerverse)
-#> ── Attaching kmerverse packages ──────────────────────── kmerverse 0.1.0 ──
-#> ✔ lims2sra        0.3.0
+#> ── Attaching kmerverse packages ──────────────────────── kmerverse 0.1.1 ──
+#> ✔ lims2sra        0.3.1
 #> ✔ sra2lab         0.2.6
 #> ✔ smash2lab       0.2.0
 #> ✔ sylph2lab       0.3.2
 #> ✔ funprofiler2lab 0.1.1
 #> ✔ rgi2lab         0.1.1
 #> ✔ gtdb3h          0.1.1
-#> ── Conflicts ──────────────────────────────────── kmerverse_conflicts() ──
-#> ✖ sra2lab::conda_bin() masks lims2sra::conda_bin()
 ```
+
+The member packages export no functions in common, so attaching them masks
+nothing among themselves; any conflicts with other attached packages are
+listed under "Conflicts".
 
 | Function | What it does |
 |----------|--------------|

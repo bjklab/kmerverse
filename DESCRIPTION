@@ -1,7 +1,7 @@
 Package: kmerverse
 Type: Package
 Title: Install and Load the 'kmerverse'
-Version: 0.1.0
+Version: 0.1.1
 Authors@R:
     person("Brendan J.", "Kelly", email = "brendank@upenn.edu",
            role = c("aut", "cre"))
@@ -24,7 +24,7 @@ Imports:
     cli (>= 3.0.0),
     funprofiler2lab (>= 0.1.1),
     gtdb3h (>= 0.1.1),
-    lims2sra (>= 0.3.0),
+    lims2sra (>= 0.3.1),
     rgi2lab (>= 0.1.1),
     smash2lab (>= 0.2.0),
     sra2lab (>= 0.2.6),
