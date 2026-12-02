@@ -1,0 +1,37 @@
+url: https://bjklab.github.io/kmerverse/
+
+template:
+  bootstrap: 5
+
+navbar:
+  structure:
+    left: [intro, reference, packages, news]
+    right: [search, github]
+  components:
+    packages:
+      text: Packages
+      menu:
+        - text: lims2sra
+          href: https://bjklab.github.io/lims2sra/
+        - text: sra2lab
+          href: https://bjklab.github.io/sra2lab/
+        - text: smash2lab
+          href: https://bjklab.github.io/smash2lab/
+        - text: sylph2lab
+          href: https://bjklab.github.io/sylph2lab/
+        - text: funprofiler2lab
+          href: https://bjklab.github.io/funprofiler2lab/
+        - text: rgi2lab
+          href: https://bjklab.github.io/rgi2lab/
+        - text: gtdb3h
+          href: https://bjklab.github.io/gtdb3h/
+
+reference:
+  - title: The kmerverse
+    desc: >
+      List the member packages, check that they are installed and up to
+      date, and report functions that mask one another.
+    contents:
+      - kmerverse_packages
+      - kmerverse_sitrep
+      - kmerverse_conflicts

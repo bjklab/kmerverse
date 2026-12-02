@@ -1,0 +1,48 @@
+Package: kmerverse
+Type: Package
+Title: Install and Load the 'kmerverse'
+Version: 0.1.0
+Authors@R:
+    person("Brendan J.", "Kelly", email = "brendank@upenn.edu",
+           role = c("aut", "cre"))
+Description: The 'kmerverse' is a set of packages for microbiome science,
+    molecular epidemiology and microbial genomics that work from raw reads,
+    without genome or contig assembly: from LIMS sample reports and SRA
+    submission ('lims2sra'), through SRA download and k-mer based profiling
+    ('sra2lab'), to the aggregation and visualization of 'sourmash'
+    sketches ('smash2lab'), 'sylph' taxonomic profiles ('sylph2lab'),
+    'fmh-funprofiler' functional profiles ('funprofiler2lab') and 'RGI'
+    resistance genes ('rgi2lab'), and plots on the GTDB phylogeny
+    ('gtdb3h'). This package installs them together at versions known to
+    work together, and loads them all with a single library(kmerverse),
+    reporting any functions that mask one another.
+URL: https://bjklab.github.io/kmerverse/, https://github.com/bjklab/kmerverse
+BugReports: https://github.com/bjklab/kmerverse/issues
+Depends:
+    R (>= 4.1)
+Imports:
+    cli (>= 3.0.0),
+    funprofiler2lab (>= 0.1.1),
+    gtdb3h (>= 0.1.1),
+    lims2sra (>= 0.3.0),
+    rgi2lab (>= 0.1.1),
+    smash2lab (>= 0.2.0),
+    sra2lab (>= 0.2.6),
+    sylph2lab (>= 0.3.2),
+    stats,
+    utils
+Suggests:
+    testthat (>= 3.0.0)
+Remotes:
+    bjklab/funprofiler2lab,
+    bjklab/gtdb3h,
+    bjklab/lims2sra,
+    bjklab/rgi2lab,
+    bjklab/smash2lab,
+    bjklab/sra2lab,
+    bjklab/sylph2lab
+License: MIT + file LICENSE
+Encoding: UTF-8
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1
