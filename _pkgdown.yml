@@ -2,6 +2,16 @@ url: https://bjklab.github.io/kmerverse/
 
 template:
   bootstrap: 5
+  includes:
+    in_header: |
+      <!-- Google tag (gtag.js) -->
+      <script async src="https://googletagmanager.com"></script>
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-9EWD5YQC2F');
+      </script>
 
 navbar:
   structure:
