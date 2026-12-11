@@ -1,4 +1,4 @@
-# kmerverse
+# kmerverse <a href="https://bjklab.github.io/kmerverse/"><img src="man/figures/logo.png" align="right" height="139" alt="kmerverse website" /></a>
 
 The *kmerverse* is a set of R packages for microbiome science, molecular
 epidemiology and microbial genomics that work together, from LIMS sample
