@@ -13,13 +13,13 @@ Website: <https://bjklab.github.io/kmerverse/>.
 ## Installation
 
 ```r
-# install.packages("remotes")
-remotes::install_github("bjklab/kmerverse")
+# install.packages("pak")
+pak::pak("bjklab/kmerverse")
 ```
 
 This installs kmerverse and all seven member packages from GitHub. Each
 package can also be installed on its own, e.g.
-`remotes::install_github("bjklab/sylph2lab")`.
+`pak::pak("bjklab/sylph2lab")`.
 
 Some kmerverse functions run command-line tools (SRA Toolkit, sourmash,
 sylph, fmh-funprofiler, RGI) in conda environments that sra2lab sets up; see

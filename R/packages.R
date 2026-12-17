@@ -77,7 +77,7 @@ kmerverse_sitrep <- function(check_github = FALSE) {
     cli::cat_line("Update with:")
     repos <- paste0("\"bjklab/", out$package[out$behind], "\"")
     cli::cat_line(
-      "  remotes::install_github(c(", paste(repos, collapse = ", "), "))"
+      "  pak::pak(c(", paste(repos, collapse = ", "), "))"
     )
   } else {
     cli::cat_line()
