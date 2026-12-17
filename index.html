@@ -81,9 +81,9 @@
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="co"># install.packages("remotes")</span></span>
-<span><span class="fu">remotes</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"bjklab/kmerverse"</span><span class="op">)</span></span></code></pre></div>
-<p>This installs kmerverse and all seven member packages from GitHub. Each package can also be installed on its own, e.g. <code>remotes::install_github("bjklab/sylph2lab")</code>.</p>
+<code class="sourceCode R"><span><span class="co"># install.packages("pak")</span></span>
+<span><span class="fu">pak</span><span class="fu">::</span><span class="fu"><a href="https://pak.r-lib.org/reference/pak.html" class="external-link">pak</a></span><span class="op">(</span><span class="st">"bjklab/kmerverse"</span><span class="op">)</span></span></code></pre></div>
+<p>This installs kmerverse and all seven member packages from GitHub. Each package can also be installed on its own, e.g. <code>pak::pak("bjklab/sylph2lab")</code>.</p>
 <p>Some kmerverse functions run command-line tools (SRA Toolkit, sourmash, sylph, fmh-funprofiler, RGI) in conda environments that sra2lab sets up; see the <a href="https://bjklab.github.io/sra2lab/" class="external-link">sra2lab website</a> for the conda requirements.</p>
 </div>
 <div class="section level2">
